@@ -1,0 +1,137 @@
+{
+  "header": {
+    "language": "العربية",
+    "login": "Login",
+    "register": "Register"
+  },
+  "breadcrumb": {
+    "home": "Home",
+    "topUp": "Top Up"
+  },
+  "topUp": {
+    "title": "Top Up",
+    "termsRequired": "Terms and Services and Privacy Policy agreement is required",
+    "cardNumber": "Travel Card Number",
+    "cardExtension": "Card Extension",
+    "email": "Email Address",
+    "selectAmount": "Select Amount",
+    "customAmount": "Custom Amount (QAR)",
+    "cardType": "Card Type",
+    "cardTypes": {
+      "gold": "Gold",
+      "silver": "Silver",
+      "standard": "Standard"
+    },
+    "agreeTerms": "I agree to the Terms and Conditions and Privacy Policy",
+    "submit": "Proceed to Payment",
+    "required": "*",
+    "cancel": "Cancel",
+    "loading": "Loading..."
+  },
+  "billing": {
+    "title": "Billing Information",
+    "totalAmount": "Total amount",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "city": "City",
+    "country": "Country",
+    "state": "State/Province",
+    "postalCode": "Postal Code",
+    "phone": "Phone",
+    "back": "Back",
+    "cancel": "Cancel",
+    "continue": "Continue",
+    "required": "*",
+    "cancelConfirm": "Are you sure you want to cancel your order?"
+  },
+  "payment": {
+    "title": "Payment Information",
+    "totalAmount": "Total amount",
+    "cardType": "Card Type",
+    "cardTypes": {
+      "visa": "Visa",
+      "mastercard": "Mastercard",
+      "amex": "American Express"
+    },
+    "cardNumber": "Card Number",
+    "expiryDate": "Expiry Date",
+    "month": "Month",
+    "cvn": "CVN",
+    "securePayment": "Secure Payment",
+    "secureInfo": "Your payment information is encrypted and secure",
+    "back": "Back",
+    "cancel": "Cancel",
+    "continue": "Continue to Review",
+    "required": "*",
+    "error": "Card Declined. Please try again.",
+    "errorGeneral": "An error occurred. Please try again.",
+    "loading": "Loading..."
+  },
+  "review": {
+    "title": "Review Your Order",
+    "totalAmount": "Total amount",
+    "orderSummary": "Order Summary",
+    "cardNumber": "Travel Card Number",
+    "email": "Email",
+    "amount": "Amount",
+    "billingInfo": "Billing Information",
+    "name": "Name",
+    "city": "City",
+    "country": "Country",
+    "state": "State",
+    "postalCode": "Postal Code",
+    "phone": "Phone",
+    "paymentInfo": "Payment Information",
+    "cardType": "Card Type",
+    "cardNumberLast4": "Card Number",
+    "expiryDate": "Expiry Date",
+    "back": "Back",
+    "cancel": "Cancel",
+    "confirm": "Confirm Payment",
+    "loading": "Loading...",
+    "cancelConfirm": "Are you sure you want to cancel your order?"
+  },
+  "otp": {
+    "title": "Enter OTP",
+    "description": "Please enter the OTP sent to your mobile number ending in",
+    "enterOtp": "Enter OTP",
+    "verify": "Verify OTP",
+    "resend": "Resend OTP",
+    "error": "Invalid OTP. Please try again.",
+    "errorLength": "Please enter a 6-digit OTP",
+    "loading": "Verifying...",
+    "cancel": "Cancel"
+  },
+  "pin": {
+    "title": "Enter PIN",
+    "description": "Please enter your card PIN to complete the payment",
+    "cardEndingIn": "Card ending in",
+    "enterPin": "Enter PIN",
+    "verify": "Verify PIN",
+    "error": "رمز اثبات الملكيه خاطئ",
+    "errorLength": "يُرجى إدخال رمز PIN من 4 إلى 6 أرقام",
+    "errorVerify": "فشل التحقق من الرمز السري. يُرجى المحاولة مرة أخرى.",
+    "loading": "Verifying...",
+    "cancel": "Cancel"
+  },
+  "progress": {
+    "billing": "Billing",
+    "payment": "Payment",
+    "review": "Review",
+    "receipt": "Receipt"
+  },
+  "footer": {
+    "metroTram": {
+      "title": "Metro & Tram",
+      "about": "About Metro & Tram",
+      "facts": "Facts & Figures",
+      "careers": "Careers",
+      "qatarRail": "Qatar Rail"
+    },
+    "whatsOn": {
+      "title": "What's On",
+      "news": "News",
+      "promotions": "Promotions"
+    }
+  }
+}
